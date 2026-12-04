@@ -39,9 +39,9 @@ function Terminal(props) {
           <Link url="https://instagram.com/joaribas" color="red" bold>
             📸instagram
           </Link>{" "}
-          <Link url="https://twitter.com/J_Ribas_" color="blue" bold>
+          {/* <Link url="https://twitter.com/J_Ribas_" color="blue" bold>
             📱twitter
-          </Link>
+          </Link> */}
         </Line>
         <Line>
           This site and other Open-Source projects at{" "}
